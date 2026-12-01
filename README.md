@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Sathyaprasath031/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Sathyaprasath031/Leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Sathyaprasath031/Leetcode/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/Sathyaprasath031/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Sathyaprasath031/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Sathyaprasath031/Leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Sathyaprasath031/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Sathyaprasath031/Leetcode/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Sathyaprasath031/Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Sathyaprasath031/Leetcode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Sathyaprasath031/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sathyaprasath031/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Sathyaprasath031/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Sathyaprasath031/Leetcode/tree/master/0148-sort-list) |
@@ -738,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Sathyaprasath031/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Sathyaprasath031/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Sathyaprasath031/Leetcode/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Sathyaprasath031/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sathyaprasath031/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Sathyaprasath031/Leetcode/tree/master/0148-sort-list) |
 | [0295-find-median-from-data-stream](https://github.com/Sathyaprasath031/Leetcode/tree/master/0295-find-median-from-data-stream) |
@@ -750,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sathyaprasath031/Leetcode/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Sathyaprasath031/Leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/Sathyaprasath031/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 ## Game Theory
@@ -1034,4 +1038,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Sathyaprasath031/Leetcode/tree/master/0332-reconstruct-itinerary) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sathyaprasath031/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
